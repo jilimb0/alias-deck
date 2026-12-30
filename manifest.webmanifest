@@ -1,0 +1,9 @@
+{
+  "name": "AliasDeck",
+  "short_name": "AliasDeck",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Custom dictionary Alias party game for lectures, bars, and classes"
+}
